@@ -1,0 +1,11 @@
+radius: 15
+
+# Ranked SMP extra inventory. The plugin opens it with this command (no slash),
+# takes the items out, and puts them back after the duel. Set to "" to disable.
+extra-inventory-command: "extrainventory"
+# Menu filler items that are NOT real player items (left in the menu, never dropped)
+extra-inventory-ignore:
+  - BARRIER
+  - GRAY_STAINED_GLASS_PANE
+  - BLACK_STAINED_GLASS_PANE
+  - RED_STAINED_GLASS_PANE

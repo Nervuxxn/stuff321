@@ -1,0 +1,13 @@
+name: DomainExpansion
+version: '1.0.0'
+main: me.domain.DomainPlugin
+api-version: '26.3'
+softdepend: [RankedSMP, RankedSMPX]
+commands:
+  domain:
+    description: Domain expansion duels
+    usage: /domain <give|setkit|terminate>
+    permission: domain.admin
+permissions:
+  domain.admin:
+    default: false
